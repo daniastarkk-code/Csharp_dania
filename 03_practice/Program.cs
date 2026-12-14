@@ -54,7 +54,7 @@ foreach (char c in TestingString)
     else if (char.IsUpper(c))
         bigLetterCount++;
 }
-
+Console.WriteLine( );
 float pentage_of_small_letters = smallLetterCount / count_of_symbols;
 float pentage_of_big_letters = bigLetterCount / count_of_symbols;
 Console.WriteLine(TestingString);
